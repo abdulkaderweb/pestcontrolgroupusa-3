@@ -1,0 +1,37 @@
+{
+  "path": "/service-areas/",
+  "label": "Service Areas",
+  "title": "Pest Control Service Areas in All 50 States | PCG USA",
+  "description": "Find local pest control coverage by region and state, from Massachusetts to California. Call with your ZIP code and we will match you with a nearby pro.",
+  "updated": "2026-12-22",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Nationwide Pest Control Coverage",
+      "copy": "From coast to coast, we connect homeowners in all 50 states with trusted, licensed local pest control professionals."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "areas",
+      "phone": "main",
+      "eyebrow": "Service areas",
+      "title": "Local pest control coverage across the United States",
+      "copy": "From coast to coast, we connect homeowners in all 50 states to trusted local pest experts nearby."
+    },
+    {
+      "type": "why",
+      "items": "steps-areas",
+      "eyebrow": "How it works",
+      "title": "Getting matched with a local pro is simple",
+      "copy": "No matter which state you're in, the process is the same."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything."
+    }
+  ]
+}

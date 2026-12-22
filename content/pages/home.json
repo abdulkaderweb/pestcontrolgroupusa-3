@@ -1,0 +1,159 @@
+{
+  "path": "/",
+  "label": "Home",
+  "title": "Pest Control Services Nationwide | Pest Control Group USA",
+  "description": "Ants, termites, rodents, roaches or spiders? Call Pest Control Group USA to speak with a specialist and get matched with a local pest control pro.",
+  "updated": "2026-12-22",
+  "image": "team-van",
+  "sections": [
+    {
+      "type": "hero",
+      "phone": "local",
+      "badge": "Trusted Local Pest Control Professionals",
+      "title": "Professional Pest Control Services",
+      "line": "For A Safer,",
+      "highlight": "Pest-Free Home.",
+      "copy": "Protect your home with professional pest control services you can trust. Our experienced team provides reliable pest control solutions designed to help homeowners eliminate pest problems and keep their homes protected year-round.",
+      "callLabel": "Speak with a pest specialist",
+      "rating": {
+        "score": "4.9 / 5.0",
+        "caption": "Trusted by thousands of U.S. homeowners",
+        "count": "+9k",
+        "avatars": [
+          [
+            "A",
+            "oklch(0.78 0.15 78)"
+          ],
+          [
+            "M",
+            "oklch(0.55 0.14 158)"
+          ],
+          [
+            "J",
+            "oklch(0.4 0.12 258)"
+          ],
+          [
+            "S",
+            "oklch(0.68 0.16 45)"
+          ]
+        ]
+      },
+      "image": "kitchen-treatment",
+      "cards": [
+        [
+          "shield-check",
+          "TRUSTED PROFESSIONALS",
+          "Serving Homeowners Nationwide"
+        ],
+        [
+          "clock",
+          "FAST RESPONSE",
+          "Ready To Help Today"
+        ]
+      ],
+      "pills": [
+        [
+          "bug",
+          "40+ Common Pests"
+        ],
+        [
+          "house",
+          "Residential Pest Control"
+        ]
+      ]
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "about",
+      "image": "homeowner-consultation",
+      "eyebrow": "Who we are",
+      "title": "Trusted Pest Control Solutions For Homes Across The United States",
+      "copy": "Your home deserves reliable protection from unwanted pests. At Pest Control Group USA, we're committed to providing professional pest control services that help homeowners protect what matters most. Whether you're dealing with an active infestation or looking for long-term prevention, our focus is simple—delivering dependable service, clear communication, and effective pest control solutions you can trust. We understand that every home is different, which is why we take the time to ensure every service is handled with professionalism, attention to detail, and a commitment to customer satisfaction.",
+      "stats": [
+        [
+          "40+",
+          "Common Pests Covered"
+        ],
+        [
+          "Residential",
+          "Home Protection Focus"
+        ],
+        [
+          "Nationwide",
+          "Service Coverage"
+        ]
+      ],
+      "id": "aboutus"
+    },
+    {
+      "type": "pests",
+      "phone": "local",
+      "callLabel": "Talk to a local expert",
+      "eyebrow": "COMMON PEST PROBLEMS",
+      "title": "Reliable Pest Control Solutions For The Most Common Household Pests",
+      "copy": "From crawling insects to unwanted rodents, our professional pest control services help protect homes from many of the most common pest problems. Explore the pest types we cover and find the right solution for your home."
+    },
+    {
+      "type": "why",
+      "eyebrow": "WHY HOMEOWNERS CHOOSE US",
+      "title": "Professional Pest Control Solutions You Can Count On",
+      "copy": "When it comes to protecting your home, choosing the right pest control team matters. We focus on dependable service, experienced professionals, and effective solutions designed to help homeowners handle pest problems with confidence."
+    },
+    {
+      "type": "services",
+      "id": "ourservices",
+      "items": "services-home",
+      "eyebrow": "OUR PEST CONTROL SERVICES",
+      "title": "Professional Pest Control Services For Every Home",
+      "copy": "From routine pest prevention to targeted treatments, our residential pest control services are designed to help protect your home from common household pests. Select the service you need to learn more."
+    },
+    {
+      "type": "process",
+      "eyebrow": "Our process",
+      "title": "Simple, transparent, and fast",
+      "copy": "From your first call to lasting protection — every step is designed to make your life easier."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "office-exterior",
+        "service-van",
+        "team-van",
+        "roadside-sign",
+        "kitchen-treatment",
+        "attic-inspection",
+        "yard-sign",
+        "front-desk"
+      ]
+    },
+    {
+      "type": "testimonials",
+      "eyebrow": "What homeowners say",
+      "title": "Real feedback from real families",
+      "copy": "Verified experiences from homeowners we've connected with local pest experts."
+    },
+    {
+      "type": "areas",
+      "phone": "local",
+      "eyebrow": "Service areas",
+      "title": "Local pest control coverage across the United States",
+      "copy": "From coast to coast, we connect homeowners in all 50 states to trusted local pest experts nearby.",
+      "id": "serviceareas"
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything.",
+      "id": "faqs"
+    },
+    {
+      "type": "blog",
+      "eyebrow": "From the blog",
+      "title": "Pest control tips from our experts",
+      "copy": "Practical, no-nonsense advice to help you spot problems early and keep your home protected."
+    }
+  ]
+}

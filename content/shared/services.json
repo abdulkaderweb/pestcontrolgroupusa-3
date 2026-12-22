@@ -1,0 +1,74 @@
+[
+  {
+    "id": "residential-pest-control",
+    "title": "Residential Pest Control",
+    "image": "service-residential",
+    "text": "Comprehensive, year-round protection for your home and family, customized to the pests common in your region.",
+    "points": [
+      "Full interior & exterior inspection",
+      "Customized treatment plan",
+      "Barrier & perimeter treatments",
+      "Seasonal follow-up visits"
+    ]
+  },
+  {
+    "id": "termite-control",
+    "title": "Termite Control",
+    "image": "service-termite",
+    "text": "Early detection and long-term protection against one of the most costly threats to any home.",
+    "points": [
+      "Thorough termite inspection",
+      "Soil & bait station treatment options",
+      "Structural damage assessment",
+      "Ongoing monitoring plans"
+    ]
+  },
+  {
+    "id": "cockroach-extermination",
+    "title": "Cockroach Extermination",
+    "image": "service-cockroach",
+    "text": "Targeted treatments that break the breeding cycle instead of just masking the problem.",
+    "points": [
+      "Identification of species & entry points",
+      "Gel bait & residual treatments",
+      "Sanitation recommendations",
+      "Follow-up visits until resolved"
+    ]
+  },
+  {
+    "id": "ant-control",
+    "title": "Ant Control",
+    "image": "service-ant",
+    "text": "Colony-focused solutions for carpenter, sugar, pavement, and fire ants.",
+    "points": [
+      "Colony & trail identification",
+      "Interior & exterior bait treatments",
+      "Entry point sealing",
+      "Prevention tips for homeowners"
+    ]
+  },
+  {
+    "id": "rodent-control",
+    "title": "Rodent Control",
+    "image": "service-rodent",
+    "text": "Humane trapping and long-term exclusion to keep mice and rats out for good.",
+    "points": [
+      "Full property inspection for entry points",
+      "Trapping & removal",
+      "Exclusion & sealing services",
+      "Sanitation guidance"
+    ]
+  },
+  {
+    "id": "spider-insect-control",
+    "title": "Spider & Insect Control",
+    "image": "service-spider",
+    "text": "Perimeter treatments that reduce webs, nests, and creepy-crawly guests year-round.",
+    "points": [
+      "Interior & exterior perimeter treatment",
+      "Web & nest removal",
+      "Seasonal insect coverage",
+      "Follow-up visits as needed"
+    ]
+  }
+]

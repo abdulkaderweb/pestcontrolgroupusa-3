@@ -1,0 +1,51 @@
+{
+  "name": "Pest Control Group USA",
+  "url": "https://pestcontrolgroupusa.com",
+  "email": "contact@pestcontrolgroupusa.com",
+  "phones": {
+    "main": { "display": "(888) 217-2466", "tel": "+18882172466" },
+    "local": { "display": "(413) 314-2352", "tel": "+14133142352" }
+  },
+  "defaultPhone": "main",
+  "social": { "facebook": "", "instagram": "", "youtube": "" },
+  "nav": [
+    ["Home", "/"],
+    ["About Us", "/about-us/"],
+    ["Our Services", "/our-services/"],
+    ["Service Areas", "/service-areas/"],
+    ["Blog", "/blog/"],
+    ["FAQs", "/faqs/"],
+    ["Contact Us", "/contact-us/"]
+  ],
+  "topbar": [
+    ["map-pin", "Serving Homeowners Nationwide"],
+    ["clock", "Speak With a Pest Control Specialist"],
+    ["badge-check", "Trusted Pest Control Solutions"],
+    ["sparkles", "Fast & Friendly Support"]
+  ],
+  "cta": {
+    "badge": "TRUSTED PEST CONTROL SUPPORT",
+    "title": "Need Pest Control Help? We're Just One Call Away.",
+    "copy": "Whether you're dealing with an active pest problem or looking to protect your home, we're here to help connect you with trusted local pest control professionals. Call now and speak with a specialist who can help you take the next step."
+  },
+  "footer": {
+    "tag": "Connecting Homeowners With Trusted Local Pest Control Professionals",
+    "copy": "Pest Control Group USA helps connect homeowners with trusted local pest control professionals. Whether you're looking for reliable pest control solutions or expert guidance.",
+    "services": [
+      ["Residential Control", "/our-services/#residential-pest-control"],
+      ["Ant Control", "/our-services/#ant-control"],
+      ["Cockroach Control", "/our-services/#cockroach-extermination"],
+      ["Spider Control", "/our-services/#spider-insect-control"],
+      ["Rodent Control", "/our-services/#rodent-control"],
+      ["Termite Control", "/our-services/#termite-control"]
+    ],
+    "company": [
+      ["About Us", "/about-us/"],
+      ["Our Services", "/our-services/"],
+      ["Service Areas", "/service-areas/"],
+      ["FAQ", "/faqs/"]
+    ],
+    "copyright": "© 2026 Pest Control Group USA. All rights reserved.",
+    "disclaimer": "Disclaimer: Pest Control Group USA is a free service to assist homeowners in connecting with local service providers. All contractors/providers are independent, and Pest Control Group USA does not warrant or guarantee any work performed. It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary licenses and insurance required for the work being performed. All persons depicted in any photo or video on this website are actors or models and are not contractors listed on Pest Control Group USA. Same-day and 24/7 emergency services are subject to provider participation, location, technician availability, and demand. Availability is not guaranteed and may vary by market and appointment capacity."
+  }
+}

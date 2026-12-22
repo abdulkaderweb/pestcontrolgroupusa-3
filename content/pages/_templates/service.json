@@ -1,0 +1,48 @@
+{
+  "path": "/SERVICE/",
+  "label": "SERVICE NAME",
+  "title": "SERVICE NAME | Pest Control Group USA",
+  "description": "70 to 160 characters written only for this service.",
+  "updated": "YYYY-MM-DD",
+  "image": "IMAGE-KEY",
+  "service": "SERVICE NAME",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "SERVICE NAME",
+      "copy": "What problem this solves.",
+      "phone": "main"
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "about",
+      "image": "IMAGE-KEY",
+      "eyebrow": "The problem",
+      "title": "Signs you need help",
+      "copy": "Text."
+    },
+    {
+      "type": "text",
+      "html": "<h2>How treatment works</h2><p>Text.</p>"
+    },
+    {
+      "type": "process",
+      "eyebrow": "Our process",
+      "title": "Simple, transparent, and fast",
+      "copy": ""
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions about SERVICE NAME",
+      "items": [
+        {
+          "q": "Question",
+          "a": "Answer."
+        }
+      ]
+    }
+  ]
+}

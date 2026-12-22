@@ -1,0 +1,53 @@
+{
+  "path": "/STATE/CITY/",
+  "label": "CITY NAME",
+  "place": "CITY NAME",
+  "region": "STATE NAME",
+  "title": "Pest Control in CITY NAME, ST | Pest Control Group USA",
+  "description": "70 to 160 characters written only for this city.",
+  "updated": "YYYY-MM-DD",
+  "phone": "local",
+  "image": "IMAGE-KEY",
+  "service": "Pest Control in CITY NAME, ST",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Pest Control in CITY NAME, ST",
+      "copy": "Two sentences only true for this city.",
+      "phone": "local"
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "about",
+      "image": "IMAGE-KEY",
+      "eyebrow": "Local overview",
+      "title": "Common pest problems in CITY NAME",
+      "copy": "Neighborhoods, housing age, water, woods, real local facts."
+    },
+    {
+      "type": "text",
+      "html": "<h2>What to expect in CITY NAME</h2><p>300+ words written for this city.</p>"
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Local questions",
+      "title": "Questions from CITY NAME homeowners",
+      "items": [
+        {
+          "q": "A local question",
+          "a": "The answer."
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "form": "contact",
+      "eyebrow": "Get in touch",
+      "title": "Get help in CITY NAME",
+      "copy": "Short text.",
+      "note": "Phone lines are answered 24/7 — average response time under 15 minutes."
+    }
+  ]
+}

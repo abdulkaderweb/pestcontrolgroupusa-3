@@ -1,0 +1,75 @@
+name: Build and publish
+
+# Every push to main updates the GitHub Pages preview.
+# When the repository variable LIVE is 1, it also updates the "deploy" branch,
+# which the hosting pulls into public_html.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: pages
+        uses: actions/configure-pages@v6
+      - run: node scripts/build.mjs
+        env:
+          PREVIEW: "1"
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+  live:
+    if: vars.LIVE == '1'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node scripts/build.mjs
+      - name: Update the deploy branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin deploy >/dev/null; then
+            git worktree add --detach ../out origin/deploy
+          else
+            git worktree add --detach ../out
+            git -C ../out checkout --orphan deploy
+          fi
+          rsync -a --delete --exclude=.git dist/ ../out/
+          cd ../out
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git commit -q -m "Site build from ${GITHUB_SHA::7}"
+          git push origin HEAD:refs/heads/deploy

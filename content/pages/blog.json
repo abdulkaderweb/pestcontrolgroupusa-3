@@ -1,0 +1,30 @@
+{
+  "path": "/blog/",
+  "label": "Blog",
+  "title": "Pest Control Tips & Advice for Homeowners | PCG USA",
+  "description": "Practical pest control advice for homeowners: spot termites early, keep rodents out in cold weather, and know when to call a professional.",
+  "updated": "2026-12-22",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Pest Control Tips From Our Experts",
+      "copy": "Practical, no-nonsense advice to help you spot problems early, understand what attracts pests, and know when it's time to call a professional."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "blog",
+      "eyebrow": "From the blog",
+      "title": "All articles",
+      "copy": "Everything we've written to help homeowners stay a step ahead of pests.",
+      "layout": "grid"
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything."
+    }
+  ]
+}

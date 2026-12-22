@@ -1,0 +1,68 @@
+[
+  {
+    "id": "residential-pest-control",
+    "title": "Residential Pest Control",
+    "image": "service-residential",
+    "text": "Protect your home year-round with dependable pest control solutions designed for everyday residential pest problems.",
+    "points": [
+      "Whole-home protection",
+      "Preventive treatment plans",
+      "Seasonal pest management"
+    ]
+  },
+  {
+    "id": "termite-control",
+    "title": "Termite Control",
+    "image": "service-termite",
+    "text": "Help protect your home from costly termite damage with effective inspection and treatment solutions.",
+    "points": [
+      "Termite inspections",
+      "Treatment solutions",
+      "Long-term protection"
+    ]
+  },
+  {
+    "id": "cockroach-control",
+    "title": "Cockroach Control",
+    "image": "service-cockroach",
+    "text": "Target cockroach infestations with proven treatment methods designed to help keep your home clean and protected.",
+    "points": [
+      "Targeted treatments",
+      "Nest identification",
+      "Prevention guidance"
+    ]
+  },
+  {
+    "id": "ant-control",
+    "title": "Ant Control",
+    "image": "service-ant",
+    "text": "Effective solutions for common household ant problems, helping prevent future infestations.",
+    "points": [
+      "Interior & exterior treatment",
+      "Colony targeting",
+      "Prevention support"
+    ]
+  },
+  {
+    "id": "rodent-control",
+    "title": "Rodent Control",
+    "image": "service-rodent",
+    "text": "Protect your home from rats and mice with comprehensive rodent control solutions.",
+    "points": [
+      "Inspection",
+      "Rodent removal",
+      "Entry point protection"
+    ]
+  },
+  {
+    "id": "spider-control",
+    "title": "Spider Control",
+    "image": "service-spider",
+    "text": "Reduce spiders and other common household pests with effective residential pest control treatments.",
+    "points": [
+      "Interior treatment",
+      "Exterior protection",
+      "Ongoing prevention"
+    ]
+  }
+]

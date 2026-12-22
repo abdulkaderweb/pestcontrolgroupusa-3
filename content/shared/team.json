@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Sarah Mitchell",
+    "role": "Customer Care",
+    "text": "Usually the first friendly voice you'll hear when you call in."
+  },
+  {
+    "name": "Daniel Brooks",
+    "role": "Dispatch",
+    "text": "Matches homeowners to the nearest available local specialist."
+  },
+  {
+    "name": "Amara Johnson",
+    "role": "Compliance",
+    "text": "Reviews licensing and insurance paperwork for every new partner."
+  },
+  {
+    "name": "Kevin Chen",
+    "role": "Quality Assurance",
+    "text": "Tracks homeowner feedback to keep our network's ratings honest."
+  },
+  {
+    "name": "Rachel Kim",
+    "role": "Partner Success",
+    "text": "Keeps our network of local pros supported and up to date."
+  },
+  {
+    "name": "Marcus Bennett",
+    "role": "Vetting & Licensing",
+    "text": "Leads background checks before any pro joins our network."
+  },
+  {
+    "name": "Elena Ruiz",
+    "role": "Customer Care Lead",
+    "text": "Oversees the team answering calls, chats, and emails daily."
+  },
+  {
+    "name": "James Whitfield",
+    "role": "Operations",
+    "text": "Coordinates scheduling logistics across every region we serve."
+  },
+  {
+    "name": "Priya Nair",
+    "role": "Reviews & Ratings",
+    "text": "Monitors homeowner reviews to flag issues before they grow."
+  },
+  {
+    "name": "Tyler Anderson",
+    "role": "Northeast Region",
+    "text": "Coordinates partner onboarding across New England and New York."
+  },
+  {
+    "name": "Monica Alvarez",
+    "role": "Southeast Region",
+    "text": "Manages local partner relationships from Florida to Virginia."
+  },
+  {
+    "name": "Brian O'Connell",
+    "role": "Midwest Region",
+    "text": "Keeps coverage strong across the Great Lakes states."
+  },
+  {
+    "name": "Jasmine Carter",
+    "role": "West Coast Region",
+    "text": "Oversees partner coverage from California to Washington."
+  },
+  {
+    "name": "Nathan Reed",
+    "role": "IT & Systems",
+    "text": "Keeps our matching systems fast and running smoothly."
+  },
+  {
+    "name": "Grace Thompson",
+    "role": "Training",
+    "text": "Onboards new customer care hires on our service standards."
+  },
+  {
+    "name": "Andre Simmons",
+    "role": "Billing Support",
+    "text": "Handles billing questions for partners and homeowners alike."
+  },
+  {
+    "name": "Laura Bennett",
+    "role": "Marketing",
+    "text": "Keeps homeowners informed about seasonal pest risks."
+  },
+  {
+    "name": "Victor Delgado",
+    "role": "Field Liaison",
+    "text": "Visits partner businesses to confirm licensing on-site."
+  },
+  {
+    "name": "Chloe Nguyen",
+    "role": "Customer Care",
+    "text": "Helps homeowners describe their pest issue clearly and fast."
+  },
+  {
+    "name": "Michael Foster",
+    "role": "Senior Dispatch",
+    "text": "Leads the dispatch team during peak call volume."
+  }
+]

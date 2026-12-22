@@ -1,0 +1,167 @@
+{
+  "office-exterior": {
+    "alt": "Brick building with a Pest Control Group USA sign above the entrance",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "team-van": {
+    "alt": "Four pest control team members in branded shirts standing beside a white service van",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "front-desk": {
+    "alt": "Reception desk with the Pest Control Group USA logo on the wall",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "roadside-sign": {
+    "alt": "Roadside Pest Control Group USA sign showing the phone number (413) 314-2352",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "service-van": {
+    "alt": "White Pest Control Group USA service van parked on a residential street",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "yard-sign": {
+    "alt": "Pest Control Group USA yard sign on the lawn in front of a home",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "attic-inspection": {
+    "alt": "Technician in a respirator inspecting attic insulation with a flashlight",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "kitchen-treatment": {
+    "alt": "Pest control technician treating the cabinet under a kitchen sink",
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "homeowner-consultation": {
+    "alt": "Pest control specialist with a tablet talking to a homeowner in a living room",
+    "w": 1399,
+    "h": 1124,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "service-residential": {
+    "alt": "Technician applying a perimeter pest treatment along the foundation of a home",
+    "w": 1200,
+    "h": 1408,
+    "widths": [
+      400,
+      600,
+      800,
+      1200
+    ]
+  },
+  "service-termite": {
+    "alt": "Close-up of several termites on a blue surface",
+    "w": 960,
+    "h": 671,
+    "widths": [
+      400,
+      600,
+      800,
+      960
+    ]
+  },
+  "service-cockroach": {
+    "alt": "Close-up of a German cockroach on a light surface",
+    "w": 960,
+    "h": 850,
+    "widths": [
+      400,
+      600,
+      800,
+      960
+    ]
+  },
+  "service-ant": {
+    "alt": "Close-up of a black ant on green moss",
+    "w": 960,
+    "h": 720,
+    "widths": [
+      400,
+      600,
+      800,
+      960
+    ]
+  },
+  "service-rodent": {
+    "alt": "Brown rat walking along the edge of water",
+    "w": 960,
+    "h": 640,
+    "widths": [
+      400,
+      600,
+      800,
+      960
+    ]
+  },
+  "service-spider": {
+    "alt": "Gray spider on a rough stucco wall",
+    "w": 960,
+    "h": 640,
+    "widths": [
+      400,
+      600,
+      800,
+      960
+    ]
+  }
+}

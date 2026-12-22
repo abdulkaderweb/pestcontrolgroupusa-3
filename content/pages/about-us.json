@@ -1,0 +1,75 @@
+{
+  "path": "/about-us/",
+  "label": "About Us",
+  "title": "About Us | Pest Control Group USA",
+  "description": "Meet the team behind Pest Control Group USA. We connect homeowners who need help now with licensed local pest control professionals across the country.",
+  "updated": "2026-12-22",
+  "image": "homeowner-consultation",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "About Pest Control Group USA",
+      "copy": "Pest Control Group USA exists to close the gap between homeowners who need help now and the licensed professionals who can actually provide it — no waiting on hold, no guesswork, no surprises."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "about",
+      "image": "homeowner-consultation",
+      "eyebrow": "Who we are",
+      "title": "Trusted Pest Control Solutions For Homes Across The United States",
+      "copy": "Your home deserves reliable protection from unwanted pests. At Pest Control Group USA, we're committed to providing professional pest control services that help homeowners protect what matters most. Whether you're dealing with an active infestation or looking for long-term prevention, our focus is simple—delivering dependable service, clear communication, and effective pest control solutions you can trust. We understand that every home is different, which is why we take the time to ensure every service is handled with professionalism, attention to detail, and a commitment to customer satisfaction.",
+      "stats": [
+        [
+          "40+",
+          "Common Pests Covered"
+        ],
+        [
+          "Residential",
+          "Home Protection Focus"
+        ],
+        [
+          "Nationwide",
+          "Service Coverage"
+        ]
+      ]
+    },
+    {
+      "type": "team",
+      "eyebrow": "Our team",
+      "title": "The People Behind Every Call",
+      "copy": "A growing, 20+ person team working behind the scenes to get you matched with the right local pro, fast."
+    },
+    {
+      "type": "why",
+      "eyebrow": "WHY HOMEOWNERS CHOOSE US",
+      "title": "Professional Pest Control Solutions You Can Count On",
+      "copy": "When it comes to protecting your home, choosing the right pest control team matters. We focus on dependable service, experienced professionals, and effective solutions designed to help homeowners handle pest problems with confidence."
+    },
+    {
+      "type": "process",
+      "eyebrow": "Our process",
+      "title": "Simple, transparent, and fast",
+      "copy": "From your first call to lasting protection — every step is designed to make your life easier."
+    },
+    {
+      "type": "testimonials",
+      "eyebrow": "What homeowners say",
+      "title": "Real feedback from real families",
+      "copy": "Verified experiences from homeowners we've connected with local pest experts."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything."
+    },
+    {
+      "type": "blog",
+      "eyebrow": "From the blog",
+      "title": "Pest control tips from our experts",
+      "copy": "Practical, no-nonsense advice to help you spot problems early and keep your home protected."
+    }
+  ]
+}

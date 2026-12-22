@@ -1,0 +1,29 @@
+[
+  {
+    "title": "5 Warning Signs Of A Termite Infestation",
+    "tag": "Termites",
+    "excerpt": "Termites cause billions in property damage every year, often undetected until the damage is done. Here are the early signs every homeowner should know.",
+    "readTime": "4 min read",
+    "image": "service-termite",
+    "url": "",
+    "imageAlt": "Termites up close, the pest behind most hidden wood damage"
+  },
+  {
+    "title": "Why Rodents Move Indoors When It Gets Cold",
+    "tag": "Rodents",
+    "excerpt": "As temperatures drop, mice and rats look for warm, dry places to nest — and your home is an easy target. Here's how to spot the signs and seal them out.",
+    "readTime": "3 min read",
+    "image": "service-rodent",
+    "url": "",
+    "imageAlt": "Brown rat outdoors, the kind of rodent that moves indoors in winter"
+  },
+  {
+    "title": "DIY Pest Control vs. Hiring A Professional",
+    "tag": "Prevention",
+    "excerpt": "Store-bought sprays can help with small, isolated problems, but recurring infestations usually need more than a quick fix. Here's how to tell which one you're dealing with.",
+    "readTime": "5 min read",
+    "image": "service-ant",
+    "url": "",
+    "imageAlt": "Black ant on moss, a common household pest"
+  }
+]

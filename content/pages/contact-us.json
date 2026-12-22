@@ -1,0 +1,39 @@
+{
+  "path": "/contact-us/",
+  "label": "Contact Us",
+  "title": "Contact Us | Pest Control Group USA",
+  "description": "Call (888) 217-2466 or send a short message to get matched with a licensed local pest control specialist. Free, with no obligation.",
+  "updated": "2026-12-22",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Let's Get You Connected",
+      "copy": "Call now for the fastest response, or send us a few details below — a licensed local pest specialist will follow up shortly, free and with no obligation."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "contact",
+      "form": "contact",
+      "phone": "local",
+      "eyebrow": "Get in touch",
+      "title": "We're here when you need us",
+      "copy": "Whether it's urgent or just a quick question, reach out however's easiest — we'll connect you with a vetted local pro fast.",
+      "note": "Phone lines are answered 24/7 — average response time under 15 minutes."
+    },
+    {
+      "type": "why",
+      "items": "steps-contact",
+      "eyebrow": "What happens next",
+      "title": "Three simple steps to getting help",
+      "copy": "Here's exactly what to expect once you reach out to us."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything."
+    }
+  ]
+}

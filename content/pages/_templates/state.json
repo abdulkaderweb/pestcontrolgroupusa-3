@@ -1,0 +1,65 @@
+{
+  "path": "/STATE/",
+  "label": "STATE NAME",
+  "place": "STATE NAME",
+  "title": "Pest Control in STATE NAME | Pest Control Group USA",
+  "description": "70 to 160 characters written only for this state.",
+  "updated": "YYYY-MM-DD",
+  "phone": "local",
+  "image": "IMAGE-KEY",
+  "service": "Pest Control in STATE NAME",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Pest Control in STATE NAME",
+      "copy": "Two sentences only true for this state.",
+      "phone": "local"
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "about",
+      "image": "IMAGE-KEY",
+      "eyebrow": "Local overview",
+      "title": "Pest problems we see in STATE NAME",
+      "copy": "Climate, housing types, seasons, real local facts."
+    },
+    {
+      "type": "text",
+      "title": "Which pests are active in each season",
+      "html": "<p>300+ words written for this state.</p>"
+    },
+    {
+      "type": "services",
+      "eyebrow": "Services",
+      "title": "Pest control services in STATE NAME",
+      "cta": "Get Started"
+    },
+    {
+      "type": "links",
+      "eyebrow": "Cities",
+      "title": "Cities we cover in STATE NAME",
+      "items": "children"
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Local questions",
+      "title": "Questions from STATE NAME homeowners",
+      "items": [
+        {
+          "q": "A question asked in this state",
+          "a": "The answer."
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "form": "contact",
+      "eyebrow": "Get in touch",
+      "title": "Get help in STATE NAME",
+      "copy": "Short text.",
+      "note": "Phone lines are answered 24/7 — average response time under 15 minutes."
+    }
+  ]
+}

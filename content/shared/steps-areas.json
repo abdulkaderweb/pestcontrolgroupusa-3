@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "phone",
+    "title": "Tell us your ZIP code",
+    "text": "Call or fill out our quick form and share where you're located."
+  },
+  {
+    "icon": "search",
+    "title": "We match you locally",
+    "text": "We connect you with a licensed, vetted pro who actually services your area."
+  },
+  {
+    "icon": "shield-check",
+    "title": "Get help fast",
+    "text": "Most homeowners hear back the same day, no matter which state they're in."
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "icon": "phone",
+    "title": "Call our specialist",
+    "text": "Tell us what you're seeing. We'll listen and understand the pest problem quickly."
+  },
+  {
+    "icon": "search",
+    "title": "Free inspection",
+    "text": "A local pro assesses your home, identifies pests, and finds entry points."
+  },
+  {
+    "icon": "clipboard-check",
+    "title": "Custom treatment plan",
+    "text": "You get a straightforward plan tailored to your home, pests, and priorities."
+  },
+  {
+    "icon": "wrench",
+    "title": "Professional treatment",
+    "text": "Modern application methods safe for residential environments."
+  },
+  {
+    "icon": "refresh-cw",
+    "title": "Follow-up protection",
+    "text": "Ongoing support to prevent pests from ever coming back."
+  }
+]

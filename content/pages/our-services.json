@@ -1,0 +1,43 @@
+{
+  "path": "/our-services/",
+  "label": "Services",
+  "title": "Termite, Rodent, Ant & Roach Control Services | PCG USA",
+  "description": "See our six pest control services: residential, termite, cockroach, ant, rodent and spider control. Call to connect with a licensed local specialist.",
+  "updated": "2026-12-22",
+  "image": "service-residential",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Complete Pest Control Coverage For Every Home",
+      "copy": "From termites to rodents, every service below connects you with a licensed local specialist — background-checked, insured, and ready to help."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "services",
+      "cta": "Get Started",
+      "eyebrow": "What we treat",
+      "title": "Six services, one call away",
+      "copy": "Every service is delivered by an independent, licensed professional in your area — not a call center script."
+    },
+    {
+      "type": "testimonials",
+      "eyebrow": "What homeowners say",
+      "title": "Real feedback from real families",
+      "copy": "Verified experiences from homeowners we've connected with local pest experts."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Frequently asked",
+      "title": "Questions homeowners ask us",
+      "copy": "Still curious? Give us a call — we're happy to walk you through anything."
+    },
+    {
+      "type": "blog",
+      "eyebrow": "From the blog",
+      "title": "Pest control tips from our experts",
+      "copy": "Practical, no-nonsense advice to help you spot problems early and keep your home protected."
+    }
+  ]
+}

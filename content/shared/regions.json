@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Northeast",
+    "states": [
+      "Connecticut",
+      "Maine",
+      "Massachusetts",
+      "New Hampshire",
+      "Rhode Island",
+      "Vermont"
+    ]
+  },
+  {
+    "name": "Mid-Atlantic",
+    "states": [
+      "Delaware",
+      "Maryland",
+      "New Jersey",
+      "New York",
+      "Pennsylvania"
+    ]
+  },
+  {
+    "name": "Southeast",
+    "states": [
+      "Alabama",
+      "Florida",
+      "Georgia",
+      "Kentucky",
+      "Mississippi",
+      "North Carolina",
+      "South Carolina",
+      "Tennessee",
+      "Virginia",
+      "West Virginia"
+    ]
+  },
+  {
+    "name": "Midwest",
+    "states": [
+      "Illinois",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Michigan",
+      "Minnesota",
+      "Missouri",
+      "Nebraska",
+      "Ohio",
+      "Wisconsin"
+    ]
+  },
+  {
+    "name": "South Central",
+    "states": [
+      "Arkansas",
+      "Louisiana",
+      "Oklahoma",
+      "Texas"
+    ]
+  },
+  {
+    "name": "Mountain West",
+    "states": [
+      "Colorado",
+      "Idaho",
+      "Montana",
+      "Nevada",
+      "North Dakota",
+      "South Dakota",
+      "Utah",
+      "Wyoming"
+    ]
+  },
+  {
+    "name": "Southwest",
+    "states": [
+      "Arizona",
+      "New Mexico"
+    ]
+  },
+  {
+    "name": "Pacific Northwest",
+    "states": [
+      "Alaska",
+      "Oregon",
+      "Washington"
+    ]
+  },
+  {
+    "name": "West Coast",
+    "states": [
+      "California",
+      "Hawaii"
+    ]
+  }
+]

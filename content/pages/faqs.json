@@ -1,0 +1,23 @@
+{
+  "path": "/faqs/",
+  "label": "FAQs",
+  "title": "Pest Control FAQs: Cost, Safety & Booking | PCG USA",
+  "description": "Answers to common pest control questions: how matching works, treatment safety for kids and pets, quotes, scheduling and which areas are covered.",
+  "updated": "2026-12-22",
+  "sections": [
+    {
+      "type": "page-hero",
+      "title": "Frequently Asked Questions",
+      "copy": "Everything homeowners usually want to know before calling — how it works, pricing, coverage, and safety."
+    },
+    {
+      "type": "trust-badges"
+    },
+    {
+      "type": "faq-categories",
+      "eyebrow": "Frequently asked",
+      "title": "Browse questions by topic",
+      "copy": "Everything homeowners usually want to know before calling — how it works, pricing, coverage, and safety."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "phone",
+    "title": "Reach out",
+    "text": "Call, email, or fill out the quick form — it takes less than a minute."
+  },
+  {
+    "icon": "search",
+    "title": "We match you",
+    "text": "We connect you with a vetted, licensed pro who covers your ZIP code."
+  },
+  {
+    "icon": "shield-check",
+    "title": "Get help fast",
+    "text": "Most homeowners hear back the same day, often within minutes."
+  }
+]
