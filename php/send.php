@@ -101,6 +101,8 @@ $to = (array) ($to ?? $cfg['forms'][$form] ?? $cfg['default']);
 $root = rtrim($_SERVER['DOCUMENT_ROOT'] ?? dirname(__DIR__), '/\\');
 $secretFile = getenv('PCG_MAIL_SECRETS') ?: dirname($root) . '/pcg-mail-secrets.php';
 $smtp = is_file($secretFile) ? require $secretFile : null;
+// Testing: with 'send_all_to' in the password file, every form goes only to that address.
+if (!empty($smtp['send_all_to'])) $to = (array) $smtp['send_all_to'];
 
 $rows = ['Name' => $d['name'], 'Phone' => $d['phone'], 'Email' => $d['email'], 'ZIP code' => $d['zip'], 'Pest issue' => $d['pest'], 'Message' => $d['message'], 'Page' => $page, 'Form' => $form, 'Time' => gmdate('Y-m-d H:i') . ' UTC'];
 $text = '';
